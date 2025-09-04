@@ -26,21 +26,6 @@ A PyTorch-based image classification project for dry fish species. Trains a cust
   - Optimization: Adam (lr 1e-3 or 1e-4), CrossEntropyLoss, early stopping (patience=5)
   - AMP: torch.cuda.amp for faster training on GPU
   - Batch size: 32 (adjust for your GPU)
-## Results (example from notebook)
-
-Model	Test Acc	Precision	Recall	F1
-
-Custom CNN	96.35%	0.9647	0.9635	0.9634
-
-ResNet50 (TL)	99.24%	0.9925	0.9924	0.9924
-
-VGG16 (TL)	98–99%	~0.98–0.99	~0.98–0.99	~0.98–0.99
-
-MobileNetV2 TL	98–99%	~0.98–0.99	~0.98–0.99	~0.98–0.99
-
-DenseNet121 TL	98–99%	~0.98–0.99	~0.98–0.99	~0.98–0.99
-
-EfficientNet-B0	98–99%	~0.98–0.99	~0.98–0.99	~0.98–0.99
 
 ## Here are some sample images- 
 
